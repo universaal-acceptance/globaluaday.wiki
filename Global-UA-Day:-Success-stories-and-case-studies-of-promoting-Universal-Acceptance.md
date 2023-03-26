@@ -1,0 +1,11 @@
+Global UA Day, also known as Global Accessibility Awareness Day (GAAD), plays a crucial role in promoting a more inclusive internet. By raising awareness about digital accessibility and inclusion, GAAD encourages organizations and communities to create digital products and services that are accessible to everyone, including people with disabilities.
+
+Digital accessibility is essential because the internet has become a fundamental part of modern society, with many essential services and activities taking place online. However, many people with disabilities face barriers to accessing and using digital products and services, such as websites, apps, and online content. These barriers can include inaccessible design, poor usability, and inadequate assistive technology support.
+
+The result is that people with disabilities can face exclusion from many aspects of modern society, including education, employment, and social interaction. By promoting digital accessibility and inclusion, GAAD aims to remove these barriers and create a more equitable online experience for everyone.
+
+Through [Global UA Day ](https://globaluaday.in/about-us/) events like workshops, webinars, and hackathons, GAAD provides a platform for individuals, organizations, and communities to learn about digital accessibility and inclusion and to collaborate on creating more accessible digital products and services. GAAD also raises awareness about the importance of digital accessibility and inclusion through social media campaigns, online resources, and other initiatives.
+
+The result of GAAD's efforts has been a growing awareness of digital accessibility and inclusion among designers, developers, and other digital professionals. Many organizations have made a significant commitment to digital accessibility and inclusion, resulting in improved access to digital products and services for people with disabilities.
+
+Overall, GAAD plays a crucial role in promoting a more inclusive internet by raising awareness about digital accessibility and inclusion and encouraging organizations and communities to create more accessible digital products and services. By working towards a more accessible and inclusive online experience, we can ensure that everyone, regardless of their abilities, can participate fully in modern society.
